@@ -66,7 +66,6 @@ figcaption{font:600 .65rem Cinzel,serif;letter-spacing:.12em;text-transform:uppe
 .token{display:grid;grid-template-columns:240px 1fr;gap:28px;align-items:start;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:22px}
 .portrait{width:100%;border-radius:10px;background:#000;image-rendering:pixelated;border:1px solid var(--line)}
 .token h4:first-child{margin-top:0}
-.trecipe{width:190px;max-width:100%;image-rendering:pixelated;border-radius:6px;border:1px solid var(--line)}
 .note{background:rgba(122,31,43,.08);border-left:4px solid var(--accent);padding:8px 12px;border-radius:0 8px 8px 0}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
 .card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
